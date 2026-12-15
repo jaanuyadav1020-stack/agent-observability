@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": "EVAL001",
+    "question": "What is the refund period?",
+    "expected": "7 days",
+    "category": "refund"
+  },
+  {
+    "id": "EVAL002",
+    "question": "How long does delivery take?",
+    "expected": "3 to 5 business days",
+    "category": "delivery"
+  },
+  {
+    "id": "EVAL003",
+    "question": "How do I reset my password?",
+    "expected": "account settings",
+    "category": "password"
+  },
+  {
+    "id": "EVAL004",
+    "question": "Can I request a refund?",
+    "expected": "7 days",
+    "category": "refund"
+  },
+  {
+    "id": "EVAL005",
+    "question": "What is the standard delivery time?",
+    "expected": "3 to 5 business days",
+    "category": "delivery"
+  },
+  {
+    "id": "EVAL006",
+    "question": "Where can I reset my password?",
+    "expected": "account settings",
+    "category": "password"
+  },
+  {
+    "id": "EVAL007",
+    "question": "What is the refund policy?",
+    "expected": "7 days",
+    "category": "refund"
+  },
+  {
+    "id": "EVAL008",
+    "question": "How many days for delivery?",
+    "expected": "3 to 5 business days",
+    "category": "delivery"
+  },
+  {
+    "id": "EVAL009",
+    "question": "Where are password settings?",
+    "expected": "account settings",
+    "category": "password"
+  },
+  {
+    "id": "EVAL010",
+    "question": "What is the company's office address?",
+    "expected": "I don't know",
+    "category": "unknown"
+  }
+]
